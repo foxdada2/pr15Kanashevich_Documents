@@ -8,14 +8,14 @@ namespace Documents_Kanashevich.Model
 {
     public class Document
     {
-        int id {  get; set; } 
-        string src { get; set; }
-        string name { get; set; }
-        string user { get; set; }
-        int id_document { get; set; }
-        DateTime date { get; set; }
-        int status { get; set; }
-        string vector { get; set; }
+        public int id {  get; set; }
+        public string src { get; set; }
+        public string name { get; set; }
+        public string user { get; set; }
+        public int id_document { get; set; }
+        public DateTime date { get; set; }
+        public int status { get; set; }
+        public string vector { get; set; }
 
     }
 }
